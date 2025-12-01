@@ -1,0 +1,60 @@
+# ---------------------------
+# Virtual environment
+# ---------------------------
+meeting-env/
+venv/
+.env/
+.envrc/
+.venv/
+
+# Virtual environment subfolders
+Lib/
+lib/
+site-packages/
+
+# ---------------------------
+# Python cache / temp files
+# ---------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ---------------------------
+# Build / Distribution
+# ---------------------------
+*.egg-info/
+dist/
+build/
+
+# ---------------------------
+# Audio / large media (optional)
+# ---------------------------
+*.wav
+*.mp3
+
+# ---------------------------
+# Secrets / credentials (do not commit)
+# ---------------------------
+credentials.json
+token.pickle
+
+# ---------------------------
+# Pip / wheel caches
+# ---------------------------
+pip-wheel-metadata/
+
+# ---------------------------
+# VS Code settings
+# ---------------------------
+.vscode/
+
+# ---------------------------
+# Jupyter Notebook Checkpoints
+# ---------------------------
+.ipynb_checkpoints/
+
+# ---------------------------
+# Logs
+# ---------------------------
+*.log
+logs/
